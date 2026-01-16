@@ -29,7 +29,7 @@ const Letter: React.FC<SectionProps> = ({ onNext }) => {
             Di hari spesial ini, anakmu ingin menuliskan sedikit rasa yang mungkin tak tersampaikan oleh lisan.
           </p>
           <p>
-            Aku sadar, tak ada kado di dunia ini yang mampu membalas setiap tetes keringat dan air matamu. Web sederhana ini kubuat dengan tangan sendiri, menyusun setiap kode dengan ingatan tentang kasih sayangmu.
+            Asyraff sadar, tak ada kado di dunia ini yang mampu membalas setiap tetes keringat dan air matamu. Web sederhana ini kubuat dengan tangan sendiri, menyusun setiap kode dengan ingatan tentang kasih sayangmu.
           </p>
           <p>
             Terima kasih telah menjadi rumah tempatku pulang, dan pelita saat duniaku gelap.
